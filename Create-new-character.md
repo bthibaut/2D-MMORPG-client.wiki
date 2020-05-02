@@ -1,4 +1,4 @@
-To create a new character, you need to head to the [character creator](https://github.com/ThibautBremand/2D-MMORPG-character-creator) interface. Then you can;
+To create a new character, you need to head to the [character creator](https://github.com/ThibautBremand/2D-MMORPG-character-creator) interface. Then you can:
 - Customize your new character
 - Choose a name for your character
 and you can click the button to create your character.

@@ -29,4 +29,4 @@ Here's a full map example:
 - The MAP2 object layers are the rectangles on each side of the map -which means all the sides of the map teleport to the same map, which is only relevant for this demo and not for a real game ;)  
 
 ## 2/ Load the map into the database
-You need to save your map from Tiled Map Editor **as JSON file**. Then you can load it into your database using the dedicated Gamemap loader page.
+You need to save your map from Tiled Map Editor **as JSON file**. Then you can load it into your database using the dedicated Gamemap loader page that you'll find [here](https://github.com/ThibautBremand/2D-MMORPG-character-creator).

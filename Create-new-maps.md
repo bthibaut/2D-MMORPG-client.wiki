@@ -1,5 +1,3 @@
-# Create new maps
-
 In this document, you will learn how to create new maps for 2D-MMORPG, and how to load them into the database.
 
 ## 1/ Mapping
